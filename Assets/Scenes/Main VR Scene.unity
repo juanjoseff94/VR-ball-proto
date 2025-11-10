@@ -2893,20 +2893,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   speed: 20
-  rotationSpeed: 0
+  rotationSpeed: 150
   resetButton:
-    m_UseReference: 1
+    m_UseReference: 0
     m_Action:
       m_Name: Reset Button
       m_Type: 0
       m_ExpectedControlType: 
-      m_Id: 6f9a5662-8744-48b2-a966-2780b98970fa
+      m_Id: d72d68e8-1001-4de8-b1f3-36ebf460e921
       m_Processors: 
       m_Interactions: 
       m_SingletonActionBindings: []
       m_Flags: 0
-    m_Reference: {fileID: 7904272356298805229, guid: c348712bda248c246b8c49b3db54643f,
-      type: 3}
+    m_Reference: {fileID: 0}
 --- !u!114 &2009332065
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3035,5 +3034,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: MainPlayer
       objectReference: {fileID: 0}
+    - target: {fileID: 7137498998746395221, guid: acc7e0f90e88aeb418df036e7340978d,
+        type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 13400000, guid: 55b5eb80338dfb74dab7f64bfd5c285c,
+        type: 2}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: acc7e0f90e88aeb418df036e7340978d, type: 3}
