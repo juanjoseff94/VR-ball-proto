@@ -1,4 +1,5 @@
 {
+    "version": 1,
     "name": "VR_actions",
     "maps": [
         {
@@ -45,7 +46,7 @@
                     "name": "LeftPrimaryValue",
                     "type": "Value",
                     "id": "dcab3d0a-9c67-4f3e-b294-da89eec249aa",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true
@@ -279,6 +280,17 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "XR",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9735a647-494e-456d-b090-68e1c95e3bdf",
+                    "path": "<XRController>{RightHand}/joystick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";XR",
                     "action": "Move",
                     "isComposite": false,
                     "isPartOfComposite": false
